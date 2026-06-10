@@ -1,7 +1,9 @@
-main: "cc.dreamcode.template.TemplatePlugin"
+main: "cc.dreamcode.goxyalert.GoxyAlertPlugin"
 version: "1.0-InDEV"
-name: "Dream-Template"
-description: "Dream-Template plugin written by dreamcode.cc"
-website: "https://dreamcode.cc"
-author: "author"
+name: "Goxy-Alert"
+description: "Alerty na cala siec Goxy (oparte na dream-template)."
+author: "K3ymilo"
 api-version: 1.13
+
+softdepend:
+  - "goxy-pubsub"
